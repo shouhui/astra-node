@@ -1,6 +1,12 @@
 
 export default function Navbar() {
   return (
-    <div>Navbar</div>
+    <nav>
+        <div className="sticky top-0 z-40 flex justify-between items-center py-1.5 mt-2.5 mb-2.5">
+            <a href="/">
+                <h1 className="font-semibold text-lg">✴️ Astra AI</h1>
+            </a>
+        </div>
+    </nav>
   )
 }

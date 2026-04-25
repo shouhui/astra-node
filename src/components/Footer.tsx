@@ -1,6 +1,6 @@
 
 export default function Footer() {
   return (
-    <div>Footer</div>
+    <footer className="p-3 text-center border-t"></footer>
   )
 }

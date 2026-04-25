@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"e:\\\\\\\\ebook\\\\\\\\前端\\\\\\\\BuldAIEnhancedWebApps\\\\\\\\practice\\\\\\\\Astra-node\\\\\\\\astra-node\\\\\\\\src\")",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
